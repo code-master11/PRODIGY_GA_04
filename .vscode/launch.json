@@ -1,0 +1,81 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶ Train pix2pix (30 epochs)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\pix2pix_cgan.py",
+            "args": [
+                "--mode", "train",
+                "--data_dir", "data/facades",
+                "--epochs", "30",
+                "--batch_size", "1",
+                "--num_workers", "0",
+                "--sample_interval", "5",
+                "--plot_interval", "5"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTHONIOENCODING": "utf-8"
+            },
+            "python": "C:\\Users\\hpath\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        },
+        {
+            "name": "▶ Train pix2pix (200 epochs FULL)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\pix2pix_cgan.py",
+            "args": [
+                "--mode", "train",
+                "--data_dir", "data/facades",
+                "--epochs", "200",
+                "--batch_size", "1",
+                "--num_workers", "0",
+                "--sample_interval", "5",
+                "--plot_interval", "10"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTHONIOENCODING": "utf-8"
+            },
+            "python": "C:\\Users\\hpath\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        },
+        {
+            "name": "▶ Test / Evaluate (best checkpoint)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\pix2pix_cgan.py",
+            "args": [
+                "--mode", "test",
+                "--data_dir", "data/facades",
+                "--checkpoint", "best",
+                "--num_workers", "0"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTHONIOENCODING": "utf-8"
+            },
+            "python": "C:\\Users\\hpath\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        },
+        {
+            "name": "▶ Download Facades Dataset",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\pix2pix_cgan.py",
+            "args": [
+                "--mode", "download",
+                "--dataset", "facades"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "env": {
+                "PYTHONIOENCODING": "utf-8"
+            },
+            "python": "C:\\Users\\hpath\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        }
+    ]
+}
